@@ -1,0 +1,17 @@
+# env files
+.env
+.env.*
+
+# dependencies
+node_modules/
+venv/
+__pycache__/
+
+# logs
+*.log
+
+# tests
+tests/
+*.test.js
+*.spec.js
+*.md
